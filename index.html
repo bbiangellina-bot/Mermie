@@ -62,7 +62,7 @@ footer{text-align:center;padding:20px 12px 100px;color:#a77c91;font-size:13px;le
 <header class="wrap">
   <div class="topline"><div class="logo">MERMiE <span>♡</span></div><div class="clock" id="clock">กำลังโหลดเวลา...</div></div>
   <nav aria-label="เมนูหลัก">
-    <a href="#about">หน้าแรก</a><a href="#rules">กฎกลาง</a><a href="#files">เช็กไฟล์</a><a href="#warning">คำเตือน</a><a href="#payment">ช่องทางโอน</a><a href="#contact">Contact</a>
+    <a href="#about">หน้าแรก</a><a href="#warning">คำเตือน</a><a href="#payment">ช่องทางโอน</a><a href="#contact">Contact</a><a href="https://discord.gg/4gztxxaKJ" target="_blank" rel="noopener">Discord</a>
   </nav>
 </header>
 <main class="wrap">
@@ -72,27 +72,11 @@ footer{text-align:center;padding:20px 12px 100px;color:#a77c91;font-size:13px;le
     <p>พื้นที่เล็ก ๆ สีชมพู สำหรับรวมข้อมูล กฎ และช่องทางติดต่อของเรา</p>
     <div class="small">SWEET · SOFT · PASTEL</div>
     <div class="btnrow" style="justify-content:center">
-      <a class="btn primary" href="#rules">♡ อ่านกฎกลาง</a>
-      <a class="btn" href="#files">♡ เช็กไฟล์</a>
-    </div>
-  </div>
-
-  <section id="rules">
-    <h2 class="section-head"><span class="ico">♡</span> กฎกลาง</h2>
-    <p class="muted">กดปุ่มเพื่อเปิดดูรูปกฎกลางทั้งสองส่วนได้เลยค่ะ</p>
-    <div class="btnrow">
-      <button class="btn primary" onclick="openImage('rules.webp','กฎกลาง Zeero x Mermie ♡')">เปิดรูปกฎกลาง</button>
-    </div>
-  </section>
-
-  <section id="files">
-    <h2 class="section-head"><span class="ico">📁</span> เช็กไฟล์</h2>
-    <p class="muted">กดปุ่มเพื่อเปิดดูรูปกฎเช็กของทีมค่ะ</p>
-    <div class="btnrow">
-      <button class="btn primary" onclick="openImage('check.webp','กฎเช็ก Zeero x Mermie ♡')">เปิดรูปกฎเช็ก</button>
+      <button class="btn primary" type="button" onclick="openImage('rules.webp','กฎกลาง Zeero x Mermie ♡')">♡ อ่านกฎกลาง</button>
+      <button class="btn" type="button" onclick="openImage('check.webp','กฎเช็ก Zeero x Mermie ♡')">♡ เช็กไฟล์</button>
       <a class="btn" href="https://discord.gg/4gztxxaKJ" target="_blank" rel="noopener">🎮 Discord</a>
     </div>
-  </section>
+  </div>
 
   <section id="warning">
     <h2 class="section-head"><span class="ico">🔔</span> คำเตือน</h2>
@@ -120,7 +104,7 @@ footer{text-align:center;padding:20px 12px 100px;color:#a77c91;font-size:13px;le
 </main>
 <footer>♡ MERMiE · MADE WITH LOVE ♡<br><span style="letter-spacing:0">ּ 𖦹𓈒ׅ กลาง: ིྀ Zeero x Mermie ⊹𓈒ׅ ׂ ۫</span></footer>
 
-<div class="player"><small>♫ MUSIC</small><button id="chooseMusicBtn" aria-label="เลือกเพลง" onclick="document.getElementById('musicFile').click()">＋</button><button id="musicBtn" aria-label="เล่นหรือหยุดเพลง" onclick="toggleMusic()">▶</button><input id="musicFile" type="file" accept="audio/*" hidden></div>
+<div class="player"><small>♫ จดหมาย · THE TOYS</small><button id="chooseMusicBtn" aria-label="เลือกเพลง" onclick="document.getElementById('musicFile').click()">＋</button><button id="musicBtn" aria-label="เล่นหรือหยุดเพลง" onclick="toggleMusic()">▶</button><input id="musicFile" type="file" accept="audio/*" hidden></div>
 <audio id="music" loop></audio>
 
 <div class="modal" id="imageModal" role="dialog" aria-modal="true" aria-labelledby="imageTitle" onclick="if(event.target===this)closeModal('imageModal')">
